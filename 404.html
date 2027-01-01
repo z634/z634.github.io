@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="./assets/file.svg">
+    <link rel="Shortcut Icon" type="image/x-icon" href="./assets/file.svg">
+    <title>文件共享</title>
+    <style>
+        * {
+            -webkit-box-sizing: border-box;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: #f5f5f5;
+            color: #201f1e;
+            font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+            font-size: 14px;
+            line-height: 1.4;
+        }
+
+        .page {
+            min-height: 100vh;
+            display: -webkit-box;
+            display: -webkit-flex;
+            display: flex;
+            -webkit-box-align: center;
+            -webkit-align-items: center;
+            align-items: center;
+            -webkit-box-pack: center;
+            -webkit-justify-content: center;
+            justify-content: center;
+            padding: 20px 16px;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 560px;
+            background: #ffffff;
+            border: 1px solid #e1dfdd;
+            border-radius: 4px;
+            box-shadow: 0 1.6px 3.6px rgba(0, 0, 0, 0.05), 0 0.3px 0.9px rgba(0, 0, 0, 0.03);
+            padding: 40px 24px;
+            text-align: center;
+        }
+
+        .ContentEntrance {
+            -webkit-animation: FloatIn 1s cubic-bezier(0, 1, 0, 1);
+            animation: FloatIn 1s cubic-bezier(0, 1, 0, 1);
+        }
+
+        .notfound-icon {
+            display: block;
+            width: 28px;
+            height: 28px;
+            margin: 0 auto 16px;
+        }
+
+        .page-title {
+            margin: 0 0 12px;
+            font-size: 56px;
+            font-weight: 600;
+            line-height: 1.1;
+            color: #201f1e;
+        }
+
+        .more {
+            margin: 8px 0 0;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.4;
+            color: #201f1e;
+        }
+
+        .more2 {
+            margin: 14px 0 0;
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 1.4;
+            color: #605e5c;
+        }
+
+        @media (max-width: 600px) {
+            .page {
+                padding: 14px 10px;
+            }
+
+            .card {
+                padding: 32px 18px;
+            }
+
+            .page-title {
+                font-size: 46px;
+            }
+
+            .more {
+                font-size: 15px;
+            }
+
+            .more2 {
+                font-size: 13px;
+            }
+        }
+
+        @media (prefers-color-scheme: dark) {
+            body {
+                background: #121212;
+                color: #e6e6e6;
+            }
+
+            .card {
+                background: #1e1e1e;
+                border-color: #333333;
+                box-shadow: 0 1.6px 3.6px rgba(0, 0, 0, 0.35);
+            }
+
+            .page-title {
+                color: #f3f2f1;
+            }
+
+            .more {
+                color: #f0f0f0;
+            }
+
+            .more2 {
+                color: #a19f9d;
+            }
+        }
+
+        @-webkit-keyframes FloatIn {
+            0% {
+                opacity: 0;
+                -webkit-transform: translateY(500px);
+                transform: translateY(500px);
+            }
+            40% {
+                opacity: 0;
+                -webkit-transform: translateY(500px);
+                transform: translateY(500px);
+            }
+            100% {
+                opacity: 1;
+                -webkit-transform: translateY(0);
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes FloatIn {
+            0% {
+                opacity: 0;
+                -webkit-transform: translateY(500px);
+                transform: translateY(500px);
+            }
+            40% {
+                opacity: 0;
+                -webkit-transform: translateY(500px);
+                transform: translateY(500px);
+            }
+            100% {
+                opacity: 1;
+                -webkit-transform: translateY(0);
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <div class="card">
+            <img class="notfound-icon" src="./assets/file.svg" alt="">
+            <div class="ContentEntrance">
+                <h1 class="page-title">404</h1>
+                <h2 class="more">找不到文件或目录。</h2>
+                <h2 class="more">你要查找的资源可能已被删除、名称已更改或暂时不可用。</h2>
+                <h3 class="more">We all have bad times.</h3>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
